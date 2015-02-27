@@ -1,4 +1,4 @@
-1. # Dynamic Proxy in Java & Python #
+# Dynamic Proxy in Java & Python #
 
 ## Dynamic Proxy in Java ##
 
