@@ -1,4 +1,4 @@
-# Dynamic Proxy in Java & Python #
+1. # Dynamic Proxy in Java & Python #
 
 ## Dynamic Proxy in Java ##
 
@@ -15,7 +15,7 @@ JDK的动态代理是基于Java的reflect技术（java.lang.reflect），其中�
 
 
 
-1. 业务接口定义：
+1. 业务接口定义：  
 ```java
     package com.hzj.proxy;
     
@@ -25,10 +25,8 @@ JDK的动态代理是基于Java的reflect技术（java.lang.reflect），其中�
     	public void removeForum(int forumId);
     
     }
-```
-
-
-2. 业务接口实现：
+```  
+2. 业务接口实现：  
 ```java    
     package com.hzj.proxy;
     
@@ -55,9 +53,8 @@ JDK的动态代理是基于Java的reflect技术（java.lang.reflect），其中�
     	}
     
     }
-```
-
-3. 将要用两个类来实现性能监控：
+```  
+3. 将要用两个类来实现性能监控：  
 ```java    
 package com.hzj.proxy;
 
@@ -77,8 +74,7 @@ public class MethodPerformace {
 		System.out.println(serviceMethod+"花费"+elapse+"毫秒。");
 	}
 }
-```
-
+```  
 ```java
 package com.hzj.proxy;
 
@@ -96,6 +92,5 @@ public class PerformanceMonitor {
 		mp.printPerformace(); //打印出业务方法性能监视的信息
 	}
 }
-```
-    
-4. 
+```  
+4. abc
