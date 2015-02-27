@@ -16,7 +16,8 @@ JDK的动态代理是基于Java的reflect技术（java.lang.reflect），其中�
 
 
 1. 业务接口定义：  
-> ```java
+> 
+```java
     package com.hzj.proxy;
     
     public interface ForumService {
@@ -27,6 +28,7 @@ JDK的动态代理是基于Java的reflect技术（java.lang.reflect），其中�
     }
 ```  
 2. 业务接口实现：  
+> 
 ```java    
     package com.hzj.proxy;
     
